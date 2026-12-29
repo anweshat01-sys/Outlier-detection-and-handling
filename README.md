@@ -25,13 +25,17 @@ Removing the 2009 row changed the mean from about 15,103 to 14,675.
 
 **Before removal**
 
-![Box plot before removal](box_plot_before.png)
-![Distribution plot before removal](distribution_plot_before.png)
+![Box plot before removal](<img width="520" height="432" alt="box_plot_before" src="https://github.com/user-attachments/assets/78cb045e-530d-4f08-8927-9d50c22a347b" />
+)
+![Distribution plot before removal](<img width="489" height="489" alt="distribution_plot_before" src="https://github.com/user-attachments/assets/58744dcd-f8ff-4ad1-a286-f9eedf8053bb" />
+)
 
 **After removal**
 
-![Box plot after removal](box_plot_after.png)
-![Distribution plot after removal](distribution_plot_after.png)
+![Box plot after removal](<img width="524" height="432" alt="box_plot_after" src="https://github.com/user-attachments/assets/30477af9-cd1a-4d8e-b13b-b18c16d9beeb" />
+)
+![Distribution plot after removal](<img width="490" height="489" alt="distribution_plot_after" src="https://github.com/user-attachments/assets/ca4ceb32-982a-47b4-a99c-a3cf7ff8cee1" />
+)
 
 ## Tools
 Python, pandas, NumPy, seaborn
